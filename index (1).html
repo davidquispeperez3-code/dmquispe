@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎂 ¡Feliz Cumpleaños AILEN! 🎂</title>
+    <style>
+        /* ===== PALETA DE COLORES PARA AILEN ===== */
+        /* Degradado base: tonos rosados, lilas y azules suaves */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #fbc2eb, #d4a5f5);
+            background-size: 400% 400%;
+            animation: gradienteFondo 14s ease infinite;
+            padding: 30px 20px;
+            box-sizing: border-box;
+        }
+
+        @keyframes gradienteFondo {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* ===== TARJETA PRINCIPAL ===== */
+        .card {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 60px 20px 60px 20px;
+            padding: 50px 40px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            text-align: center;
+            color: #2d1b3d;
+            animation: flotar 5s ease-in-out infinite;
+            transition: transform 0.3s ease;
+        }
+
+        @keyframes flotar {
+            0% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-15px) scale(1.01); }
+            100% { transform: translateY(0px) scale(1); }
+        }
+
+        /* ===== TÍTULO CON NOMBRE ===== */
+        h1 {
+            font-size: 3.2rem;
+            margin: 0 0 5px;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff6b9d, #c084fc, #60a5fa, #ff6b9d);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: brilloNombre 4s ease infinite;
+            letter-spacing: 3px;
+            text-shadow: 0 0 40px rgba(192, 132, 252, 0.4);
+        }
+
+        @keyframes brilloNombre {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .subtitulo {
+            font-size: 1.4rem;
+            color: #4a2c5e;
+            font-weight: 600;
+            margin-top: -5px;
+            background: rgba(255, 255, 255, 0.3);
+            display: inline-block;
+            padding: 5px 25px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        /* ===== EMOJIS ANIMADOS ===== */
+        .emoji-gigante {
+            font-size: 5rem;
+            display: inline-block;
+            animation: saltar 2s ease infinite;
+            margin: 10px 0 5px;
+        }
+
+        @keyframes saltar {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            30% { transform: scale(1.3) rotate(-10deg); }
+            60% { transform: scale(1.1) rotate(10deg); }
+        }
+
+        /* ===== CONFETI DECORATIVO ===== */
+        .confeti {
+            font-size: 2.2rem;
+            letter-spacing: 14px;
+            display: block;
+            margin: 10px 0 5px;
+            animation: girarConfeti 8s linear infinite;
+        }
+
+        @keyframes girarConfeti {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.1); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+
+        .confeti-reverso {
+            font-size: 2rem;
+            letter-spacing: 10px;
+            display: block;
+            margin: 8px 0;
+            animation: girarConfetiReverso 10s linear infinite;
+        }
+
+        @keyframes girarConfetiReverso {
+            0% { transform: rotate(360deg) scale(1); }
+            50% { transform: rotate(180deg) scale(0.9); }
+            100% { transform: rotate(0deg) scale(1); }
+        }
+
+        /* ===== MENSAJE PRINCIPAL ===== */
+        .mensaje {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            background: rgba(255, 255, 255, 0.35);
+            padding: 25px 25px;
+            border-radius: 50px 10px 50px 10px;
+            margin: 25px 0;
+            backdrop-filter: blur(8px);
+            box-shadow: inset 0 0 25px rgba(255, 255, 255, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            color: #2d1b3d;
+            font-weight: 500;
+            text-align: left;
+        }
+
+        .mensaje p {
+            margin: 18px 0;
+        }
+
+        .mensaje strong {
+            color: #d63384;
+            font-weight: 700;
+        }
+
+        .mensaje .nombre-destacado {
+            font-size: 1.5rem;
+            background: linear-gradient(45deg, #d63384, #6c5ce7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .mensaje .manualidades {
+            background: linear-gradient(45deg, #6c5ce7, #a29bfe, #6c5ce7);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            animation: brilloManualidades 3s ease infinite;
+        }
+
+        @keyframes brilloManualidades {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .mensaje .emoji-texto {
+            font-size: 1.4rem;
+        }
+
+        /* ===== FRASE DESTACADA ===== */
+        .frase-destacada {
+            background: linear-gradient(135deg, #ff6b9d, #c084fc);
+            padding: 18px 20px;
+            border-radius: 40px 10px 40px 10px;
+            color: white;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin: 20px 0;
+            box-shadow: 0 8px 25px rgba(192, 132, 252, 0.4);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            animation: pulseFrase 3s ease-in-out infinite;
+        }
+
+        @keyframes pulseFrase {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        /* ===== DETALLE DEL LIBRO ===== */
+        .detalle-libro {
+            display: inline-block;
+            background: linear-gradient(135deg, #f8f0ff, #e8d5f5);
+            padding: 12px 30px;
+            border-radius: 50px;
+            margin: 15px 0 10px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #4a2c5e;
+            box-shadow: 0 6px 0 #b8a0c9, 0 10px 25px rgba(0, 0, 0, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            transition: all 0.2s ease;
+            cursor: default;
+            animation: latidoLibro 2.5s ease infinite;
+        }
+
+        @keyframes latidoLibro {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+
+        .detalle-libro:hover {
+            transform: translateY(3px) scale(1.02);
+            box-shadow: 0 3px 0 #b8a0c9;
+        }
+
+        /* ===== LISTA DE ANÉCDOTAS (decorativa) ===== */
+        .anecdotas {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 30px 10px 30px 10px;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-left: 5px solid #c084fc;
+            border-right: 5px solid #ff6b9d;
+            font-size: 1rem;
+            text-align: left;
+            color: #2d1b3d;
+        }
+
+        .anecdotas ul {
+            list-style: none;
+            padding: 0;
+            margin: 8px 0;
+        }
+
+        .anecdotas ul li {
+            padding: 8px 0 8px 35px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%23c084fc" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>') left center no-repeat;
+            background-size: 24px;
+        }
+
+        /* ===== FIRMA ===== */
+        .firma {
+            margin-top: 30px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #2d1b3d;
+            animation: parpadeo 3s ease infinite;
+        }
+
+        @keyframes parpadeo {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .firma span {
+            background: linear-gradient(135deg, #ff6b9d, #c084fc);
+            padding: 8px 25px;
+            border-radius: 50px;
+            color: white;
+            box-shadow: 0 5px 20px rgba(192, 132, 252, 0.4);
+            display: inline-block;
+        }
+
+        /* ===== SEPARADORES ===== */
+        .separador {
+            width: 80%;
+            height: 3px;
+            margin: 20px auto;
+            background: linear-gradient(90deg, transparent, #c084fc, #ff6b9d, #60a5fa, transparent);
+            border-radius: 10px;
+            animation: separadorBrillo 3s ease infinite;
+        }
+
+        @keyframes separadorBrillo {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px 20px;
+                border-radius: 40px 10px 40px 10px;
+            }
+            h1 {
+                font-size: 2.4rem;
+            }
+            .mensaje {
+                font-size: 1rem;
+                padding: 18px;
+            }
+            .emoji-gigante {
+                font-size: 3.8rem;
+            }
+            .subtitulo {
+                font-size: 1rem;
+                padding: 4px 18px;
+            }
+            .frase-destacada {
+                font-size: 1rem;
+                padding: 14px 15px;
+            }
+            .detalle-libro {
+                font-size: 0.95rem;
+                padding: 10px 20px;
+            }
+            .confeti {
+                font-size: 1.6rem;
+                letter-spacing: 8px;
+            }
+            .confeti-reverso {
+                font-size: 1.4rem;
+                letter-spacing: 6px;
+            }
+            .firma {
+                font-size: 1rem;
+            }
+            .mensaje .nombre-destacado {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 20px 15px;
+            }
+            .mensaje {
+                font-size: 0.9rem;
+                padding: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+
+        <!-- ===== CONFETI SUPERIOR ===== -->
+        <div class="confeti">🎊🎉✨🌈🎊🎉✨🌈</div>
+
+        <!-- ===== TÍTULO CON NOMBRE ===== -->
+        <h1>🎂 ¡Feliz Cumpleaños, AILEN! 🎂</h1>
+        <div class="subtitulo">✨ La estrella de las clases de inglés ✨</div>
+
+        <!-- ===== EMOJIS SALTARINES ===== -->
+        <div class="emoji-gigante">🥳🎁🌟🎈</div>
+
+        <!-- ===== MENSAJE PRINCIPAL ===== -->
+        <div class="mensaje">
+
+            <p>
+                <span class="nombre-destacado">🌟 AILEN 🌟</span>, ¡feliz cumpleaños! 🥳
+                <span class="emoji-texto">🎉🎂</span>
+            </p>
+
+            <p>
+                Me alegra muchísimo haberte conocido en las clases de inglés, porque además de aprender juntos 
+                (y reírnos de nuestros errores 😅), encontré a una <strong>gran amiga</strong>. 
+                Puedo reconocer a una gran persona nada más me habla, y tú fuiste una de ellas. :D
+                <span class="emoji-texto">💖</span>
+            </p>
+
+            <div class="separador"></div>
+
+            <p>
+                <strong>📖 Como regalo especial, quiero darte mi <em>libro impreso de física</em></strong> 
+                que saqué hace poco. Si quieres saber las <strong>muchas anécdotas</strong> de cómo llegué a redactarlo, 
+                deberá ser en persona, ¡jaja! porque son demasiadas... 😂
+            </p>
+
+            <p>
+                Sé que quizá no lo uses para estudiar física (¡y está bien! 😄), pero para mí es una forma de mostrarte que 
+                <span class="manualidades">✂️ también puedo escribir y hacer “manualidades” ✂️</span>, 
+                aunque no sean del tipo normal jaja. 
+                <span class="emoji-texto">🔬📐✨</span>
+            </p>
+
+            <p>
+                Es un detalle hecho con <strong>muchísima dedicación</strong> y cariño, y espero que lo recibas 
+                como un <strong>símbolo de nuestra amistad</strong> y del aprecio que te tengo. 
+                <span class="emoji-texto">💜</span>
+            </p>
+
+            <div class="separador"></div>
+
+            <p>
+                <strong>Que este nuevo año de vida</strong> esté lleno de aprendizajes, alegrías, 
+                viajes, buenos momentos y personas que te valoren como tú mereces. 
+                <span class="emoji-texto">🌍✈️📚</span>
+            </p>
+
+            <p>
+                <strong>¡Disfruta tu día al máximo!</strong> 
+                <span class="emoji-texto">🎂🎁🌟🎈</span>
+            </p>
+        </div>
+
+        <!-- ===== FRASE DESTACADA ===== -->
+        <div class="frase-destacada">
+            “La amistad no es una cosa grande, son un millón de cosas pequeñas” 💫
+        </div>
+
+        <!-- ===== ANÉCDOTAS (decorativo) ===== -->
+        <div class="anecdotas">
+            <strong>📚 Algunas de esas anécdotas del libro:</strong>
+            <ul>
+                <li>🧪 La vez que casi incendio el laboratorio (mental) con mis ecuaciones.</li>
+                <li>📝 Las 37 versiones del primer capítulo hasta que quedó "presentable".</li>
+                <li>☕️ El café que se derramo sobre los borradores interminables.</li>
+                <li>😂 Y la más importante: los errores que aun existen.</li>
+            </ul>
+        </div>
+
+        <!-- ===== DETALLE DEL LIBRO ===== -->
+        <div class="detalle-libro">
+            📖 “Física - laboratorio” — Edición especial para AILEN ✨
+        </div>
+
+        <!-- ===== CONFETI INTERMEDIO ===== -->
+        <div class="confeti-reverso">✨🎈🌟🎉✨🎈🌟🎉</div>
+
+        <!-- ===== MENSAJE FINAL ===== -->
+        <div class="mensaje" style="margin-top: 15px; text-align: center; background: rgba(255,255,255,0.2);">
+            <p style="font-size: 1.1rem;">
+                <strong>Gracias por ser tan increíble, AILEN.</strong> 
+                <span class="emoji-texto">💖</span><br>
+                Que la vida te devuelva toda la luz que compartes con los demás. 
+                <span class="emoji-texto">🌞</span>
+            </p>
+        </div>
+
+        <!-- ===== FIRMA ===== -->
+        <div class="firma">
+            <span>💜 Con todo mi cariño, tu amigo de inglés: DAVID 💜</span>
+        </div>
+
+        <!-- ===== CONFETI INFERIOR ===== -->
+        <div class="confeti" style="margin-top: 15px;">🎊🌈🎉✨🎊🌈🎉✨</div>
+
+    </div>
+</body>
+</html>
